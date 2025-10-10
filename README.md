@@ -1,5 +1,5 @@
 
-# React E-commerce Vite (Proyecto completo)
+# React E-commerce Vite (Proyecto completo) Juan Cruz Quiroga
 
 Proyecto SPA de e-commerce creado con **React + Vite** y **Firebase Firestore**.
 
@@ -11,12 +11,4 @@ Proyecto SPA de e-commerce creado con **React + Vite** y **Firebase Firestore**.
 - `.env.example` con las variables necesarias para Firebase
 - Estilos básicos en `src/styles.css`
 
-## Cómo usarlo (local)
-1. Copiar `.env.example` a `.env.local` y completar las credenciales de Firebase.
-2. Instalar dependencias: `npm install`
-3. Iniciar en modo desarrollo: `npm run dev`
-4. (Opcional) Poblar la colección `products`: `npm run seed` (requiere variables de entorno)
-
-## Notas
-- Si prefieres Bootstrap o Material UI puedo adaptar los estilos.
 
